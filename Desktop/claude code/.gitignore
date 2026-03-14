@@ -1,0 +1,14 @@
+# Arduino derleme çıktıları
+build/
+*.elf
+*.bin
+*.hex
+*.map
+
+# Arduino IDE ayarları
+*.bak
+
+# OS dosyaları
+.DS_Store
+Thumbs.db
+desktop.ini
